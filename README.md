@@ -42,24 +42,19 @@
 ![Cursor](https://img.shields.io/badge/Cursor-000000?style=for-the-badge)
 ![ChatGPT](https://img.shields.io/badge/ChatGPT-74AA9C?style=for-the-badge&logo=openai&logoColor=white)
 
-# 🧩 Competitive Programming:
+# 🧩 Competitive Programming
 
-<p><b>Skills:</b> Data Structures • Algorithms • Dynamic Programming • Graph Algorithms • Problem Solving</p>
+**Skills:** Data Structures • Algorithms • Dynamic Programming • Graph Algorithms • Problem Solving
 
-<div align="center">
+### 🟠 LeetCode
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/mikasa06/)
+![Rating](https://img.shields.io/badge/Rating-1747-FFA116?style=flat-square)
+![Top 10.85%](https://img.shields.io/badge/Top-10.85%25-FFA116?style=flat-square)
+![Problems](https://img.shields.io/badge/500%2B-Problems-FFA116?style=flat-square)
 
-  <table border="0">
-    <tr>
-      <td align="center" width="200px">
-        <a href="YOUR_LEETCODE_URL">
-          <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode"/>
-        </a>
-      </td>
-      <td align="center">
-        <img src="https://img.shields.io/badge/1747-Top%2010.85%25-FFA116?style=flat-square" alt="LeetCode Rating"/>
-        <img src="https://img.shields.io/badge/500%2B-Problems-FFA116?style=flat-square" alt="Problems Solved"/>
-      </td>
-    </tr>
+### 🔵 Codeforces
+[![Codeforces](https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/Sreelekha_Reddy)
+![Rating](https://img.shields.io/badge/Pupil-1227-1F8ACB?style=flat-square)
 
     <tr>
       <td align="center" width="200px">
