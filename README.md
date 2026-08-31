@@ -56,20 +56,6 @@
 [![Codeforces](https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/Sreelekha_Reddy)
 ![Rating](https://img.shields.io/badge/Pupil-1227-1F8ACB?style=flat-square)
 
-    <tr>
-      <td align="center" width="200px">
-        <a href="YOUR_CODEFORCES_URL">
-          <img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces"/>
-        </a>
-      </td>
-      <td align="center">
-        <img src="https://img.shields.io/badge/Pupil-1227-1F8ACB?style=flat-square" alt="Codeforces Rating"/>
-      </td>
-    </tr>
-  </table>
-
-</div>
-
 # 🏆 Achievements:
 
 - 🥇 Selected for **Amazon ML Summer School 2026**, among the top 3,000 of 134,420+ applicants.
@@ -78,6 +64,6 @@
 
 # 🌐 Connect With Me:
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sreelekha06)
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](YOUR_GITHUB_URL)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/devverse06)
