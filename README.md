@@ -80,7 +80,6 @@
 
 - 🥇 Selected for **Amazon ML Summer School 2026**, among the top 3,000 of 134,420+ applicants.
 - 🧩 Solved **500+ DSA problems** across coding platforms.
-- 📈 **LeetCode 1747 (Top 10.85%)** and **Codeforces 1227 (Pupil)**.
 
 # 🌐 Connect With Me:
 
