@@ -42,19 +42,39 @@
 ![Cursor](https://img.shields.io/badge/Cursor-000000?style=for-the-badge)
 ![ChatGPT](https://img.shields.io/badge/ChatGPT-74AA9C?style=for-the-badge&logo=openai&logoColor=white)
 
-# 🧩 Competitive Programming
+# 🧩 Competitive Programming:
 
-**Skills:** Data Structures • Algorithms • Dynamic Programming • Graph Algorithms • Problem Solving
+<p><b>Skills:</b> Data Structures • Algorithms • Dynamic Programming • Graph Algorithms • Problem Solving </p>
+<div align="center">
+  
+  <table border="0">
+    <tr>
+      <td align="center" width="200px">
+        <a href="https://leetcode.com/u/mikasa06/">
+          <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode"/>
+        </a>
+      </td>
+      <td align="center">
+        <img src="https://img.shields.io/badge/1747-FFA116?style=flat-square" alt="Contest Rating"/>
+      </td>
+    </tr>
+    <tr>
+      <td align="center" width="200px">
+        <a href="https://codeforces.com/profile/Sreelekha_Reddy">
+          <img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="CodeForces"/>
+        </a>
+      </td>
+      <td align="center">
+        <img src="https://img.shields.io/badge/Pupil-1227-1F8ACB?style=flat-square" alt="Rating"/>
+      </td>
+    </tr>
+  </table>
 
-### 🟠 LeetCode
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/mikasa06/)
-![Rating](https://img.shields.io/badge/Rating-1747-FFA116?style=flat-square)
-![Top 10.85%](https://img.shields.io/badge/Top-10.85%25-FFA116?style=flat-square)
-![Problems](https://img.shields.io/badge/500%2B-Problems-FFA116?style=flat-square)
+</div>
 
-### 🔵 Codeforces
-[![Codeforces](https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/Sreelekha_Reddy)
-![Rating](https://img.shields.io/badge/Pupil-1227-1F8ACB?style=flat-square)
+
+
+
 
 # 🏆 Achievements:
 
